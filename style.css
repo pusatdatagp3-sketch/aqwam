@@ -28,3 +28,10 @@ footer a{color:inherit}
 .palet img{width:100%}
 .abc{overflow-wrap:anywhere}
 .elemen{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;align-items:center}
+.lencana{width:200px;float:left;border-radius:8px}
+.filosofi article img{margin:0 auto;max-height:420px;border-radius:16px}
+.lebar{width:100%;border-radius:12px}
+.kop{width:min(520px,100%);margin:0 auto}
+.hero h1{clear:both}
+.logos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.logos img{width:100%;height:360px;object-fit:contain;background:#fff;border-radius:16px;padding:1.25rem}
